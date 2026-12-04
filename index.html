@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8f2">
+<meta name="robots" content="noindex,nofollow">
+<title>家庭养猫助手 · 小程序需求草案</title>
+<meta name="description" content="我们想一起做一款养猫小程序。买什么、怎么照顾、怎样请人帮忙，从每只猫自己的记录聊起。">
+<meta property="og:title" content="家庭养猫助手 · 小程序需求草案">
+<meta property="og:description" content="从一罐猫罐头开始，一起聊聊想要怎样的养猫小程序。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">🐾</span> 家庭养猫助手</a><a class="discuss-link" href="#questions">一起讨论</a></div></header>
+<main id="top">
+<section class="lead wrap" aria-labelledby="page-title">
+  <div class="lead-copy"><p class="eyebrow"><i></i>微信小程序需求草案</p>
+    <h1 id="page-title">记住每只猫的<br><em>日常与偏好。</em></h1>
+    <p class="intro">我家哪只猫爱吃这款？上次驱虫是什么时候？我们想做一本全家都能用的养猫手册，让下次选购、日常照顾和临时托人帮忙，都有据可查。</p>
+    <a class="primary" href="#first">看看首版怎么做</a>
+  </div>
+  <figure class="hero-photo"><img src="cat.jpg" width="451" height="300" alt="虎斑猫 Chelsea 的脸部近照"><figcaption><span>产品讨论稿</span><time datetime="2026-12-04">2026.12.04</time></figcaption></figure>
+</section>
+<nav class="toc wrap" aria-label="阅读目录"><a href="#why">产品定位</a><a href="#first">首版建议</a><a href="#later">后续想法</a><a href="#questions">待讨论</a></nav>
+<section id="why" class="section wrap">
+  <div class="section-title"><h2>什么时候会打开它？</h2><p>这是长期想服务的三个场景。先从自己的猫开始，一个人用也有价值。</p></div>
+  <div class="moments">
+    <article><h3>买东西时</h3><p>查自家猫的口味、看同规格的历史买价。遇上陌生款，还能参考口味相近的猫吃得怎么样。</p></article>
+    <article><h3>照顾猫时</h3><p>看手里还有哪些餐包、上次何时刷牙或驱虫。家人轮流照顾，也知道上一位做过什么。</p></article>
+    <article><h3>请人帮忙时</h3><p>把饮食偏好整理成照顾说明，发给上门喂猫的朋友。想分享时，也能只选一款罐头的体验给猫友看。</p></article>
+  </div>
+  <aside class="example"><div class="example-label">举个例子</div><div><p class="quote">同一款鸡肉罐，橘猫吃光了，狸花只喝汤。</p><p>记下这一次，下回拼单就知道给谁买；出门托人喂猫时，也交代得清。</p></div></aside>
+</section>
+<section id="first" class="section first"><div class="wrap">
+  <div class="section-title"><h2>第一版，从一罐猫罐头开始</h2><p>平台已定为微信小程序。以下是建议的首版范围，具体取舍一起商量。</p></div>
+  <div class="task"><div class="task-name"><span>开罐后</span><h3>按猫记口味</h3></div><div><p>选商品、选猫，记下喜欢或不喜欢；愿意的话再写一句。只记试吃也能保存。</p><p class="test"><b>试用时看</b>同一款给两只猫吃，从猫名或商品点进去，都能找到各自的反应。</p></div></div>
+  <div class="task"><div class="task-name"><span>再买前</span><h3>按规格查买价</h3></div><div><p>记下在哪买、哪天买、规格和实付价。隔段时间再遇促销，就有自己的价格参照。</p><p class="test"><b>试用时看</b>同规格两次购买都能查到，单罐和整箱的差别看得清楚。</p></div></div>
+  <div class="task"><div class="task-name"><span>拆快递时</span><h3>尽量少填一遍</h3></div><div><p>常买的商品直接搜出来。陌生款先拍包装、写个短名称，稍后补资料。扫码匹配先用真实餐包试。</p><p class="test"><b>试用时看</b>扫不出来也能记，下次还能找回。拿一批不同餐包试录，看看会在哪一步放弃。</p></div></div>
+  <p class="pages"><b>建议先做的三个页面</b><span>我的猫</span><span>记一次</span><span>商品详情</span></p>
+</div></section>
+<section id="later" class="section wrap">
+  <div class="section-title"><h2>接下来，还想做什么？</h2><p>这些方向值得继续讨论。点开一项，看它解决什么问题、还有什么待确认。</p></div>
+  <div class="ideas">
+    <details><summary>商品评论与猫咪画像</summary><p>群友想在商品下看真实试吃体验，还想了解发表评论的人养的猫平时爱吃什么。先试试“哪只猫吃了、反应怎样、推不推荐”这三项够不够，再决定是否做总分、公开哪些资料。</p></details>
+    <details><summary>包装上传与配方识别</summary><p>想让大家上传进口罐头包装，用 AI 辅助识别配方，保留原图、允许改字。先拿真实包装试识别效果；配方分级和评分标准仍待讨论。</p></details>
+    <details><summary>护理日历与家庭交接</summary><p>在月历上用牙刷等图标记下当天做过的护理，一眼找到上回驱虫的日期。先试试家人是否会随手记，再定哪些事项需要提醒、什么时候提醒。</p></details>
+    <details><summary>库存、效期与猫友试用</summary><p>群里聊过用《过期了》管理数量、位置和到期日，也有人因餐包种类太多而放弃录入。先找出大家愿意长期维护的信息。邀请熟悉的猫友或团员试用、给贡献商品的人一个标识，也是可选做法。</p></details>
+    <details><summary>讨论中参考了哪些工具？</summary><p>《肥崽》和《铲屎官的日常》帮大家说清了对护理记录的偏好，尤其是日期格里的直观图标。体重、记账等能力出现在竞品里，群友是否会用还需要验证。</p></details>
+    <details><summary>怎么找到第一批试用者？</summary><p>可以先邀请经常买罐头的猫友和团员，带着手头的商品试一轮，再看口碑分享和上传贡献标识有没有用。小红书、抖音和 TikTok 是讨论过的推广渠道。群里也聊到拼单和海淘，小程序内的下单流程仍需单独定义。</p></details>
+  </div>
+</section>
+<section id="questions" class="questions"><div class="wrap question-inner">
+  <div><h2>想听听你的用法</h2><p>挑一个最有感触的问题，带个真实例子回群聊就好。</p></div>
+  <div><ol id="question-list"><li>下次买罐头，你更想先看自家猫的旧记录，还是别人的试吃评价？</li><li>怎样的价格记录对你有用？要不要收群里看到的报价？整箱、单罐你习惯怎么比？</li><li>一次收到十种陌生餐包，你愿意为每种填哪几项？哪一步会让你关掉小程序？</li></ol>
+  <button id="copy" type="button" hidden>复制讨论题</button><span class="copy-status" role="status" aria-live="polite"></span></div>
+</div></section>
+</main>
+<footer class="wrap"><p>家庭养猫助手 · 群友讨论稿<br><small>据 2026 年 12 月 4 日 09:34–10:11 的三份微信导出整理，合并后共 291 条消息。页面中的使用举例和首版排序供讨论。</small><br><small>封面摄影：Stefan van der Walt · <a href="https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.chelsea" rel="noopener noreferrer">Chelsea（CC0）</a></small></p><a href="#top">回到顶部</a></footer>
+<script>
+const btn=document.querySelector('#copy');
+const statusText=document.querySelector('.copy-status');
+btn.hidden=false;
+btn.addEventListener('click',async()=>{
+  const prompts=Array.from(document.querySelectorAll('#question-list li'),(item,i)=>(i+1)+'. '+item.textContent).join('\n');
+  let copied=false;
+  try{await navigator.clipboard.writeText(prompts);copied=true;}catch(_){
+    const area=document.createElement('textarea');area.value=prompts;area.readOnly=true;area.style.cssText='position:fixed;top:0;left:-1000px';document.body.append(area);area.select();area.setSelectionRange(0,area.value.length);
+    try{copied=document.execCommand('copy');}catch(_){}area.remove();
+  }
+  statusText.textContent=copied?'已复制，可以回群粘贴。':'长按上方问题即可选择复制。';
+});
+</script>
+</body></html>
